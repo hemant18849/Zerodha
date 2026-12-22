@@ -4,10 +4,12 @@ const express = require("express");
 const mongoose = require("mongoose");
 const bodyParser = require("body-parser");
 const cors = require("cors");
+const authRoutes = require("./routes/authRoutes");
 
 
 const dns = require("dns");
 dns.setServers(["8.8.8.8","1.1.1.1"]);
+
 
 const { HoldingsModel } = require("./model/HoldingsModel");
 
@@ -19,8 +21,28 @@ const uri = process.env.MONGO_URL;
 
 const app = express();
 
-app.use(cors());
+
 app.use(bodyParser.json());
+
+
+/* ai based signup setup............................... */
+const cookieParser = require("cookie-parser");
+
+app.use(cors({
+    origin: [
+        "http://localhost:3000",
+        "http://localhost:3001"
+    ],
+    credentials: true
+}));
+
+app.use(express.json());
+app.use(cookieParser());
+app.use("/api/auth", authRoutes);
+
+/* ..................................................... */
+
+
 
 /* app.get("/addHoldings", async (req, res) => {
   let tempHoldings = [

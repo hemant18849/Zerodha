@@ -1,4 +1,4 @@
-import React from "react";
+/* import React from "react";
 import {Link} from "react-router-dom";
 
 function Navbar() {
@@ -22,6 +22,18 @@ function Navbar() {
               Signup
             </Link>
           </li>
+
+
+
+          <li class="nav-item">
+            <Link class="nav-link "  to="/Login">
+              Login
+            </Link>
+          </li>
+
+
+
+
           <li class="nav-item">
             <Link class="nav-link" to="/about">
               About
@@ -45,6 +57,34 @@ function Navbar() {
         </ul>
       </div>
     </nav>
+  );
+}
+
+export default Navbar;
+ */
+
+
+import React from "react";
+import { Link, NavLink } from "react-router-dom";
+
+function Navbar() {
+  return (
+    <header className="zd-nav">
+      <div className="zd-inner">
+        <Link to="/">
+          <img src="media/images/logo.svg" alt="Zerodha" width="130" />
+        </Link>
+        <nav>
+          <NavLink to="/signup">Signup</NavLink>
+          <NavLink to="/login">login</NavLink>
+          <NavLink to="/about">About</NavLink>
+          <NavLink to="/product">Products</NavLink>
+          <NavLink to="/pricing">Pricing</NavLink>
+          <NavLink to="/support">Support</NavLink>
+          <span>☰</span>
+        </nav>
+      </div>
+    </header>
   );
 }
 

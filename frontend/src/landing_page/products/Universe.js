@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Universe({ imageURL, productName, productDescription, learnMore }) {
   return (
@@ -52,7 +53,7 @@ function Universe({ imageURL, productName, productDescription, learnMore }) {
             mis-selling.
           </p>
         </div>
-        <button type="button" class="btn-solid theme-primary " style={{width:"20%",margin:"0 auto"}}>Signup Now</button>
+        <Link to="/signup"type="button" class="btn-solid  theme-primary " style={{width:"20%",margin:"0 auto"}} >Signup Now</Link>
       </div>
     </div>
   );

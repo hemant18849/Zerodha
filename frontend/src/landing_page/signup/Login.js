@@ -14,7 +14,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:3002/api/auth/login",
+        "https://zerodha-silk.vercel.app/api/auth/login",
         {
           method: "POST",
           headers: {
@@ -28,13 +28,14 @@ function Login() {
         }
       );
 
+
       const data = await response.json();
 
       if (response.ok && data.success) {
         alert("Login Successful!");
 
         // Redirect to Dashboard
-        window.location.href = "http://localhost:3001";
+        window.location.href = "https://zerodha-tj27.vercel.app/dashboard";
       } else {
         alert(data.message || "Invalid credentials");
       }

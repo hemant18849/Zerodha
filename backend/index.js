@@ -30,8 +30,8 @@ const cookieParser = require("cookie-parser");
 
 app.use(cors({
     origin: [
-        "http://localhost:3000",
-        "http://localhost:3001"
+        "https://zerodha-fbak.vercel.app/",
+        "https://zerodha-tj27.vercel.app/"
     ],
     credentials: true
 }));

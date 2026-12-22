@@ -107,7 +107,7 @@ function Signup() {
 
   try {
     const response = await fetch(
-      "http://localhost:3002/api/auth/signup",
+      "https://zerodha-tj27.vercel.app/api/auth/signup",
       {
         method: "POST",
         headers: {
@@ -124,7 +124,7 @@ function Signup() {
       alert("Signup successful!");
 
       // Redirect to Dashboard
-      window.location.href = "http://localhost:3001";
+      window.location.href = "https://zerodha-tj27.vercel.app/dashboard";
     } else {
       alert(data.message || "Signup failed");
     }

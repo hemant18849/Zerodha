@@ -107,7 +107,7 @@ function Signup() {
 
   try {
     const response = await fetch(
-      "https://zerodha-tj27.vercel.app/api/auth/signup",
+      "https://zerodha-silk.vercel.app/api/auth/signup",
       {
         method: "POST",
         headers: {

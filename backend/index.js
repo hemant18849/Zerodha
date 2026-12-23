@@ -238,8 +238,10 @@ app.use("/api/auth", authRoutes);
   res.send("Order saved!");
 });
  
+
+mongoose.connect(uri);
 app.listen(PORT, () => {
   console.log("App started!");
-  mongoose.connect(uri);
   console.log("DB started!");
 });
+module.exports = app;
